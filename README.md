@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Abhinandan Hegde
 
-<!--
-**abhinandanhegde/abhinandanhegde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack & systems builder working with **TypeScript**, **Python**, **JavaScript**, and **C**. Focused on privacy-first tooling, collaborative web apps, and shipping fast at hackathons.
 
-Here are some ideas to get you started:
+#### Featured Projects
+- **[VaultDrop](https://github.com/abhinandanhegde/VaultDrop)** *(TypeScript)* — Privacy-first platform for controlled information sharing with client-side encryption, recipient-specific access, PIN auth, time-locked release, and policy-driven self-destruct.
+- **[CollabLevel](https://github.com/abhinandanhegde/CollabLevel)** *(TypeScript)* — Level-based collaboration management system.
+- **[depsandbox](https://github.com/melgiri-org/depsandbox)** *(C)* — Systems project under `@melgiri-org`.
+- **[CivicMesh](https://github.com/Keshav-Ag-11/CivicMesh)** *(JavaScript)* — Collaborative JavaScript project.
+- **[hackerrank-oct](https://github.com/abhinandanhegde/hackerrank-oct)** *(Python)* — HackerRank Orchestrate Hackathon (Oct 2026) submission.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+`TypeScript` · `JavaScript` · `Python` · `C` · `HTML/CSS`
