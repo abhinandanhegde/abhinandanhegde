@@ -185,12 +185,15 @@ A collaborative civic-tech web app concept designed to make public-issue reporti
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=abhinandanhegde&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinandanhegde&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-  <br /><br />
-  <img src="https://streak-stats.demolab.com?user=abhinandanhegde&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhinandanhegde&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=abhinandanhegde&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinandanhegde&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=abhinandanhegde&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
 </div>
 
 ---
