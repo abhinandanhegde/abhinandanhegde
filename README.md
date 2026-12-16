@@ -1,18 +1,37 @@
-### Hi, I'm Abhinandan Hegde 👋
+<p align="center">
+<img src="./assets/header.svg" alt="Abhinandan Hegde — Systems & Full-Stack Engineer" width="100%" />
+</p>
 
-Full-stack & systems builder (CSE @ RVCE, Bengaluru) working with **TypeScript**, **Next.js**, **Python**, **C/C++**, and **JavaScript**. Focused on privacy-first tooling, developer platforms, and shipping fast at hackathons.
+<p align="right">
+<a href="https://www.linkedin.com/in/abhinandan-hegde">LinkedIn</a> ·
+<a href="https://github.com/abhinandanhegde">GitHub</a>
+</p>
 
-- **Open to:** Hackathons, full-stack & systems collaborations, and building security/developer tools
-- **Connect:** [LinkedIn](https://www.linkedin.com/in/abhinandan-hegde) · [GitHub](https://github.com/abhinandanhegde)
+### Selected Engineering
 
-#### Featured Projects
+| Project | Architecture & Problem Solved | Stack | Outcome | 
+| ----- | ----- | ----- | ----- | 
+| [**VaultDrop**](https://github.com/abhinandanhegde/VaultDrop) | Zero-trust secret sharing with client-side `AES-256-GCM` encryption, `PBKDF2` key derivation, recipient binding, time-locks, and burn-after-reading. | `Next.js` · `TypeScript` · `Supabase` | **5th Place @ CloneFest 2.0** | 
+| [**BugNexus (`PROJECT2`)**](https://github.com/abhinandanhegde/PROJECT2) | Deterministic bug-tracking platform with duplicate detection, risk scoring, and dependency graph triage. | `TypeScript` | Active build | 
+| [**depsandbox**](https://github.com/melgiri-org/depsandbox) | Low-level systems sandboxing project under `@melgiri-org`. | `C` | Systems | 
+| [**CollabLevel**](https://github.com/abhinandanhegde/CollabLevel) | Level-based collaboration management system. | `TypeScript` | Full-stack | 
+| [**CivicMesh**](https://github.com/Keshav-Ag-11/CivicMesh) | Collaborative civic-tech web application. | `JavaScript` | Team build | 
 
-- **[VaultDrop](https://github.com/abhinandanhegde/VaultDrop)** *(Next.js · Supabase · TypeScript)* — **5th Place @ CloneFest 2.0.** Privacy-first secret-sharing platform with client-side AES-256-GCM encryption, PBKDF2 key derivation, recipient-specific access, time-locked release, and burn-after-reading.
-- **[BugNexus (`PROJECT2`)](https://github.com/abhinandanhegde/PROJECT2)** *(TypeScript)* — Deterministic bug-tracking platform with smart triage, duplicate detection, risk scoring, and dependency graph analysis.
-- **[CollabLevel](https://github.com/abhinandanhegde/CollabLevel)** *(TypeScript)* — Level-based collaboration management system.
-- **[depsandbox](https://github.com/melgiri-org/depsandbox)** *(C)* — Systems sandbox project under `@melgiri-org`.
-- **[CivicMesh](https://github.com/Keshav-Ag-11/CivicMesh)** *(JavaScript)* — Collaborative civic-tech web application.
+<details>
+<summary><b>Architecture Notes — How VaultDrop & BugNexus Work</b></summary>
 
-#### Tech Stack
+* **VaultDrop (Zero-Server-Trust):** Encryption happens entirely in the browser via Web Crypto (`PBKDF2` key derivation + `AES-256-GCM`). Supabase stores only ciphertext and access policies (time-lock / burn-after-reading), never plaintext or decryption keys.
 
-`TypeScript` · `JavaScript` · `Next.js` · `Python` · `C` · `C++` · `Supabase` · `MongoDB` · `SQL` · `Docker` · `Vercel`
+* **BugNexus (Deterministic Triage):** Scores incoming issues using dependency-graph impact and structural duplicate matching so engineering teams resolve root blockers before downstream symptoms.
+
+</details>
+
+### Stack
+
+```
+Languages   TypeScript · JavaScript · Python · C · C++ · SQL
+Frontend    Next.js · React · Tailwind CSS
+Backend/DB  Supabase · MongoDB · Node.js
+Infra       Docker · Vercel · Git · Linux
+
+```
