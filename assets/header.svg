@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="100%" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.92); }
+      }
+      .cursor { animation: blink 1.1s infinite; }
+      .dot { animation: pulse 2.4s ease-in-out infinite; transform-origin: 736px 25px; }
+    </style>
+  </defs>
+
+  <rect width="880" height="240" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1" y="1" width="878" height="238" rx="11" fill="url(#grid)"/>
+
+  <line x1="0" y1="48" x2="880" y2="48" stroke="#21262d" stroke-width="1"/>
+  <circle cx="24" cy="24" r="5" fill="#30363d"/>
+  <circle cx="42" cy="24" r="5" fill="#30363d"/>
+  <circle cx="60" cy="24" r="5" fill="#30363d"/>
+  <text x="82" y="28" class="mono" font-size="12" fill="#7d8590">abhinandan@rvce:~/profile</text>
+
+  <rect x="720" y="14" width="140" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="736" cy="25" r="4" fill="#3fb950" class="dot"/>
+  <text x="748" y="29" class="mono" font-size="11" fill="#c9d1d9">OPEN TO BUILD</text>
+
+  <text x="32" y="96" class="sans" font-size="34" font-weight="700" fill="#f0f6fc" letter-spacing="-0.5">Abhinandan Hegde</text>
+  <rect x="32" y="110" width="420" height="2" fill="url(#accentLine)"/>
+
+  <text x="32" y="138" class="mono" font-size="14" fill="#8b949e">Systems &amp; Full-Stack Engineer  ·  CSE @ RVCE, Bengaluru</text>
+
+  <text x="32" y="176" class="mono" font-size="13" fill="#58a6ff">$</text>
+  <text x="48" y="176" class="mono" font-size="13" fill="#c9d1d9">cat focus.txt</text>
+  <text x="32" y="200" class="mono" font-size="13" fill="#7ee787">→</text>
+  <text x="50" y="200" class="mono" font-size="13" fill="#e6edf3">Zero-trust crypto (AES-256-GCM) · Deterministic bug triage · C sandboxing</text>
+  <rect x="626" y="188" width="8" height="14" fill="#58a6ff" class="cursor"/>
+
+  <rect x="680" y="72" width="168" height="96" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="696" y="96" class="mono" font-size="11" fill="#7d8590">HIGHLIGHT</text>
+  <text x="696" y="118" class="sans" font-size="15" font-weight="600" fill="#f0f6fc">5th @ CloneFest 2.0</text>
+  <text x="696" y="138" class="mono" font-size="11" fill="#58a6ff">VaultDrop (Next.js)</text>
+  <text x="696" y="154" class="mono" font-size="11" fill="#8b949e">CGPA 8.9 / 10</text>
+</svg><
